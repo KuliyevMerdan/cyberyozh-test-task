@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    image: cyberyozh-test-task
+    ports:
+      - "3000:3000"
+    environment:
+      JSONPLACEHOLDER_URL: https://jsonplaceholder.typicode.com
+    restart: unless-stopped

@@ -1,0 +1,22 @@
+# Keep the build context small and free of local artifacts and secrets.
+.git
+.github
+.next
+node_modules
+coverage
+playwright-report
+test-results
+blob-report
+docs
+task
+e2e
+tests
+*.md
+!README.md
+.env*
+*.pem
+.DS_Store
+npm-debug.log*
+Dockerfile
+.dockerignore
+compose.yaml
