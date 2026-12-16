@@ -9,8 +9,8 @@ test-results
 blob-report
 docs
 task
-e2e
-tests
+# tests/ and e2e/ stay: `next build` type-checks every file in tsconfig, test files included,
+# and their types come from tests/setup.ts. None of it reaches the final image anyway.
 *.md
 !README.md
 .env*
